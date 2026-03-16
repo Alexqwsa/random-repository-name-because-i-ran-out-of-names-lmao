@@ -1,0 +1,9 @@
+{
+  "name": "random-steam-bot",
+  "description": "hmm",
+  "version": "0.0.1",
+  "dependencies": {
+    "steam-user": "^5.3.0",
+    "steamid": "^2.1.0"
+  }
+}
